@@ -20,6 +20,7 @@
     { name: 'Model Gap Fix', id: 'QdG47OkI', cat: 'Performance', desc: 'Fixes visual gaps in item and block models.' },
     { name: 'Ixeris', id: 'p8RJPJIC', cat: 'Performance', desc: 'Improves FPS by optimizing how the game polls input events, such as mouse movement.' },
     { name: 'Debugify', id: 'QwxR6Gcd', cat: 'Performance', desc: 'Fixes a wide range of vanilla Minecraft bugs.' },
+    { name: 'Cobbleboost', id: 'UnZwG5gK', cat: 'Performance', desc: 'Cobblemon optimizations.' },
 
     // Visuals
     { name: 'Continuity', id: '1IjD5062', cat: 'Visuals', desc: 'Connected textures support for a cleaner, more polished look.' },
